@@ -1,0 +1,5 @@
+= Welcome to the Snaptic Rawtext. =
+We aim to be the No. 1 resource for everything modding in Synaptic. If
+you'd like, feel free to contribute your knowledge to the wiki, but first
+and foremost, you should always prioritize <code>guide.txt</code> as the
+"source of truth", so to speak.
